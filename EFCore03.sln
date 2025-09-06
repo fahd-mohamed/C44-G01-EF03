@@ -1,9 +1,11 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
-VisualStudioVersion = 17.14.36401.2 d17.14
+VisualStudioVersion = 17.14.36401.2
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EFCore03", "EFCore03\EFCore03.csproj", "{569E09D6-9411-4188-9FDE-08A8544F3AE6}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "InheritanceExample", "InheritanceExample\InheritanceExample.csproj", "{D709AF77-5A35-4C2C-B2AD-296E760305CB}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -15,6 +17,10 @@ Global
 		{569E09D6-9411-4188-9FDE-08A8544F3AE6}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{569E09D6-9411-4188-9FDE-08A8544F3AE6}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{569E09D6-9411-4188-9FDE-08A8544F3AE6}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D709AF77-5A35-4C2C-B2AD-296E760305CB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D709AF77-5A35-4C2C-B2AD-296E760305CB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D709AF77-5A35-4C2C-B2AD-296E760305CB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D709AF77-5A35-4C2C-B2AD-296E760305CB}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
